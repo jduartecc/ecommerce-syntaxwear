@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SyntaxWear E-commerce</title>
+    <title>SyntaxWear - Tênis e Sneakers Online</title>
     <link rel="stylesheet" href="./reset.css">
     <link rel="stylesheet" href="./variables.css">
     <link rel="stylesheet" href="./src/css/base.css">
@@ -12,22 +12,26 @@
 
 </head>
 <body>
-    <header>
-        <a href="index.html">
-            <img src="src/assets/images/logos/" alt="SyntaxWear Página Inicial">
+    <header class="site-header">
+    <h1 class="logo">
+        <a href="/" title="SyntaxWear - Tênis e Sneakers Online">
+            <img src="src/assets/images/logos/logo.svg" alt="SyntaxWear - Tênis e Sneakers Online">
         </a>
+    </h1>
 
-        <nav>
+        <nav class="nav-center" aria-label="Categorias principais do site">
             <ul class="menu">
                 <li><a href="/masculino">Masculino</a></li>
                 <li><a href="/feminino" target="_blank">Feminino</a></li>
                 <li><a href="/outlet" target="_blank">Outlet</a></li>
-                <li><a href="/nossas-lojas" target="_blank">Nossas Lojas</a></li>
-                <li><a href="/sobre" target="_blank">Sobre</a></li>
-            </ul>
-        </nav>
-
-            <ul class="utilidades">
+            </ul>  
+        </nav> 
+        
+        <nav class="nav-right" aria-label="Categorias secundárias do site">
+            <ul>
+                <li><a href="#">Nossas Lojas</a></li>
+                <li><a href="#" target="_blank">Sobre</a></li>
+                <li><a href="#" target="_blank">Promoções</a></li>
                 <li>
                     <button type="button">
                         <img src="src/assets/icons/login.svg" alt="Abrir minha conta">
@@ -36,7 +40,7 @@
 
                 <li>
                     <a href="/faq">
-                        <img src="src/assets/icons/faq" alt="Dúvidas e Perguntas frequentes">
+                        <img src="src/assets/icons/faq.svg" alt="Dúvidas e Perguntas frequentes">
                     </a>
                 </li>
 
@@ -46,6 +50,8 @@
                   </button>
                 </li>
             </ul>
+        </nav>
+
         
     </header>
 
